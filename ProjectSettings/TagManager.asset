@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Block
+  - Body
+  - Enemy
+  - Arrow
+  - SpawnPoint
+  - RandomMover
+  - Target
+  - TRexDeathZone
+  - SmallTRex
+  - Environment
+  - PlayerHand
+  - MovieCamera
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Interactable
+  - Lock
+  - Hand
+  - Portal
+  - Hide
+  - LineOfSightDetector
+  - SteeringWheel
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
